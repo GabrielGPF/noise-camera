@@ -1,0 +1,33 @@
+Noise Camera – Proprietary Software License
+
+Copyright (c) 2025 Gabriel G P Fardoski
+
+All rights reserved.
+
+This software and its source code (“Software”) are the exclusive property of Gabriel G P Fardoski (“Owner”). By accessing, downloading, installing, or using the Software, you agree to the following terms:
+
+1. Grant of Permission
+   You are granted a limited, non-exclusive, non-transferable, revocable license to use the Software for personal, non-commercial purposes only.
+
+2. Restrictions
+   You may NOT:
+
+   * copy, reproduce, or redistribute the Software in any form;
+   * modify, alter, or create derivative works based on the Software;
+   * share, publish, or disclose the Software or any portion of its source code;
+   * use the Software or any part of it for commercial purposes;
+   * sublicense, rent, lease, sell, or otherwise transfer the Software or any rights to it.
+
+3. Ownership
+   The Software is licensed, not sold. All rights, title, and interest remain exclusively with the Owner.
+
+4. No Warranty
+   The Software is provided “as is,” without warranty of any kind, express or implied.
+
+5. Termination
+   The Owner may terminate this license at any time. Upon termination, you must immediately stop using the Software and destroy all copies.
+
+6. Governing Law
+   This license shall be governed by the laws of the jurisdiction of the Owner unless otherwise required by law.
+
+If you do not agree to all terms above, do not install, copy, or use the Software.
